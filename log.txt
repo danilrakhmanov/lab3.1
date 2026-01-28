@@ -1,0 +1,5 @@
+2026-01-28 10:00:00 INFO Starting application
+2026-01-28 10:00:00 ERROR Failed to connect to database
+2026-01-28 10:00:00 WARNING Low memory usage detected
+2026-01-28 10:00:00 ERROR Timeout while processing request
+2026-01-28 10:00:00 INFO Application started successfully
